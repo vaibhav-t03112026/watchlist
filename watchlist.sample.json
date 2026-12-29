@@ -1,0 +1,9 @@
+{
+  "films": [
+    {"title": "Harry Potter and the Philosopher's Stone", "franchise": "Harry Potter", "year": 2001, "watched": true},
+    {"title": "Harry Potter and the Chamber of Secrets", "franchise": "Harry Potter", "year": 2002, "watched": true},
+    {"title": "Harry Potter and the Prisoner of Azkaban", "franchise": "Harry Potter", "year": 2004, "watched": false},
+    {"title": "X-Men", "franchise": "X-Men", "year": 2000, "watched": false},
+    {"title": "X2", "franchise": "X-Men", "year": 2003, "watched": false}
+  ]
+}
